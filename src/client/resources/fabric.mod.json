@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "visualclient",
+  "version": "${version}",
+  "name": "Visual Client",
+  "description": "Client-side only visuals: particle aura, fake skeletons, visual wheel.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.visualclient.VisualClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
